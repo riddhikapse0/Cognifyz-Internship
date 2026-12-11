@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #333;
+}
+
+/* Header */
+.hero-section {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.hero-section p {
+    font-size: 18px;
+}
+
+/* Section headings */
+.section-title {
+    text-align: center;
+    color: #5b3585;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* Bulma card */
+.card {
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card-image img {
+    object-fit: cover;
+}
+
+/* Bootstrap grid boxes */
+.grid-box {
+    background: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 12px;
+    min-height: 150px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.grid-box:hover {
+    background: #eee8fa;
+    transform: translateY(-5px);
+}
+
+.grid-box h3 {
+    color: #764ba2;
+    font-size: 23px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.grid-box p {
+    font-size: 15px;
+    margin: 0;
+}
+
+/* Footer */
+footer {
+    background: #29243a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 27px;
+    }
+
+    .hero-section p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+}

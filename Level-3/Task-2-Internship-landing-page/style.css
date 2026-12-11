@@ -1,0 +1,299 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #f7f8fc;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: #211b45;
+    color: white;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #a9b8ff;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #a9b8ff;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 8%;
+    background: linear-gradient(135deg, #5546a5, #2876bd);
+    color: white;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.tagline {
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+    color: #e0e6ff;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.hero-description {
+    max-width: 720px;
+    margin: 0 auto 30px;
+    font-size: 17px;
+    color: #f0f2ff;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 13px 30px;
+    background: #ffffff;
+    color: #51439b;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #211b45;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Common Section Styling */
+.about,
+.benefits,
+.qualifications {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.about h2,
+.benefits h2,
+.qualifications h2 {
+    font-size: 30px;
+    color: #44377e;
+    margin-bottom: 22px;
+}
+
+/* About Section */
+.about > p {
+    max-width: 850px;
+    margin: auto;
+    color: #666;
+}
+
+.duration {
+    margin: 30px auto 0;
+    padding: 20px;
+    max-width: 450px;
+    background: #e9eaff;
+    border-radius: 10px;
+}
+
+.duration h3 {
+    color: #51439b;
+    margin-bottom: 8px;
+}
+
+/* Benefits Section */
+.benefits {
+    background: #eceeff;
+}
+
+.benefit-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.benefit-card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-8px);
+}
+
+.benefit-card h3 {
+    color: #51439b;
+    margin-bottom: 15px;
+}
+
+.benefit-card p {
+    color: #666;
+}
+
+/* Qualifications Section */
+.qualification-box {
+    max-width: 700px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    text-align: left;
+}
+
+.qualification-box ul {
+    padding-left: 25px;
+}
+
+.qualification-box li {
+    margin: 12px 0;
+    color: #555;
+}
+
+/* Call To Action */
+.cta {
+    text-align: center;
+    padding: 65px 8%;
+    background: linear-gradient(135deg, #5546a5, #2876bd);
+    color: white;
+}
+
+.cta h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    margin-bottom: 25px;
+}
+
+/* Footer */
+footer {
+    background: #211b45;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #a9b8ff;
+    margin-bottom: 8px;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Tablet Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .benefit-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .navbar ul {
+        gap: 10px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .about,
+    .benefits,
+    .qualifications {
+        padding: 45px 6%;
+    }
+
+    .about h2,
+    .benefits h2,
+    .qualifications h2 {
+        font-size: 25px;
+    }
+
+    .benefit-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cta {
+        padding: 45px 6%;
+    }
+
+    .cta h2 {
+        font-size: 25px;
+    }
+}
